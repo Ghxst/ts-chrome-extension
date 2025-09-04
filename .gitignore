@@ -1,0 +1,12 @@
+key.pem
+extension_id
+
+node_modules/
+dist/
+
+# OS junk
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
